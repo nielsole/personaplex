@@ -13,6 +13,11 @@ dependencies = [
     "torch >= 2.2.0, < 2.5",
     "aiohttp>=3.10.5, <3.11",
 ]
+
+[project.optional-dependencies]
+summarizer = ["openai>=1.0.0"]
+whisper = ["faster-whisper>=1.0.0"]
+coherence = ["openai>=1.0.0", "faster-whisper>=1.0.0"]
 authors = [{name="Rajarshi Roy", email="rajarshir@nvidia.com"}]
 maintainers = [{name="Rajarshi Roy", email="rajarshir@nvidia.com"}]
 license = {text = "MIT"}
