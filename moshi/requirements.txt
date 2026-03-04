@@ -7,3 +7,7 @@ sounddevice==0.5
 sphn>=0.1.4,<0.2
 torch>=2.2.0,<2.5
 aiohttp>=3.10.5,<3.11
+# optional: LLM summarizer (pip install openai)
+openai>=1.0.0
+# optional: user audio transcription (pip install faster-whisper)
+faster-whisper>=1.0.0
